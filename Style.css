@@ -1,0 +1,296 @@
+*{
+   margin:0;
+   padding:0;
+   box-sizing:border-box;
+}
+ 
+body{
+   overflow:hidden;
+   background:black;
+}
+ 
+#tela{
+   position:relative;
+   width:100vw;
+   height:100vh;
+   overflow:hidden;
+ 
+   background:
+   linear-gradient(
+       to bottom,
+       #050816 0%,
+       #0a1033 40%,
+       #140038 100%
+   );
+ 
+   border-bottom:25px solid #210808;
+}
+ 
+ #menu{
+   position:absolute;
+   width:100%;
+   height:100%;
+   background:rgba(0,0,0,.85);
+
+   display:flex;
+   justify-content:center;
+   align-items:center;
+
+   z-index:1000;
+}
+ 
+.ninja{
+   position:absolute;
+   width:120px;
+   left:100px;
+   bottom:-25px;
+   z-index:4;
+}
+ 
+ 
+.vilao{
+   position:absolute;
+   width:110px;
+   bottom:-20px;
+   z-index:4;
+ 
+   animation: animaVilao 2s infinite linear;
+}
+ 
+@keyframes animaVilao{
+ 
+   from{
+       right:-150px;
+   }
+ 
+   to{
+       right:100%;
+   }
+ 
+}
+ 
+ 
+.shuriken{
+   position:absolute;
+   width:50px;
+   bottom:120px;
+   z-index:3;
+ 
+   animation: animaShuriken 8s infinite linear;
+}
+ 
+@keyframes animaShuriken{
+ 
+   from{
+       right:-600px;
+   }
+ 
+   to{
+       right:100%;
+   }
+ 
+}
+ 
+ 
+.placar{
+   position:absolute;
+   top:20px;
+   right:20px;
+ 
+   display:flex;
+   align-items:center;
+   gap:10px;
+ 
+   color:white;
+   font-size:32px;
+   font-weight:bold;
+   font-family:Arial, sans-serif;
+ 
+   z-index:100;
+}
+ 
+.icone-shuriken{
+   width:40px;
+   height:40px;
+}
+ 
+ 
+ 
+.nuvens{
+   position:absolute;
+   width:350px;
+   opacity:.35;
+}
+ 
+.nuvem1{
+   top:50px;
+   animation:nuvens 20s infinite linear;
+}
+ 
+.nuvem2{
+   top:150px;
+   animation:nuvens 30s infinite linear;
+}
+ 
+@keyframes nuvens{
+ 
+   from{
+       right:-500px;
+   }
+ 
+   to{
+       right:100%;
+   }
+ 
+}
+ 
+ 
+.raio{
+   position:absolute;
+   width:450px;
+   opacity:0;
+}
+ 
+.raio1{
+   top:40px;
+   left:15%;
+ 
+   animation:pisca 4s infinite;
+}
+ 
+.raio2{
+   top:120px;
+   right:15%;
+ 
+   animation:pisca 6s infinite;
+}
+ 
+@keyframes pisca{
+ 
+   0%,90%,100%{
+       opacity:0;
+   }
+ 
+   92%,95%,98%{
+       opacity:1;
+   }
+ 
+}
+ 
+ 
+.pulo{
+   animation: animaNinja 800ms ease-out;
+}
+ 
+@keyframes animaNinja{
+ 
+   0%{
+       bottom:-25px;
+   }
+ 
+   50%{
+       bottom:225px;
+   }
+ 
+   100%{
+       bottom:-25px;
+   }
+ 
+}
+ 
+ 
+.gameover{
+   position:absolute;
+   width:60%;
+   left:20%;
+   top:8%;
+
+   visibility:hidden;
+   z-index:10;
+}
+
+
+
+.logo-menu{
+   position:absolute;
+
+   width:60%;
+   max-width:900px;
+
+   top:8%;
+   left:50%;
+
+   transform:translateX(-50%);
+}
+
+.logo-menu{
+   position:absolute;
+
+   width:60%;
+   max-width:900px;
+
+   top:8%;
+   left:50%;
+
+   transform:translateX(-50%);
+}
+
+#btnIniciar{
+   position:absolute;
+
+   bottom:20px;
+   left:50%;
+
+   transform:translateX(-50%);
+}
+
+#btnIniciar{
+   position:absolute;
+
+   bottom:20px;
+   left:50%;
+
+   transform:translateX(-50%);
+}
+
+#menu button,
+#btnReiniciar{
+   padding:15px 40px;
+   font-size:24px;
+   font-weight:bold;
+   border:none;
+   border-radius:10px;
+   cursor:pointer;
+
+   background:#b30000;
+   color:white;
+
+   box-shadow:
+      0 0 10px #ff0000,
+      0 0 20px #660000;
+}
+
+
+#reiniciar{
+   position:absolute;
+   width:100%;
+   bottom:20px;
+
+   display:none;
+   justify-content:center;
+
+   z-index:1000;
+}
+
+.timer{
+   position:absolute;
+   top:20px;
+   left:20px;
+
+   color:white;
+   font-size:32px;
+   font-weight:bold;
+   font-family:Arial, sans-serif;
+
+   z-index:100;
+}
